@@ -1,0 +1,76 @@
+/* Light theme variables (default) */
+:root {
+  --bg-color: #f4f6f8;
+  --card-bg: #ffffff;
+  --text-color: #1a202c;
+  --muted-text: #4a5568;
+  --btn-bg: #1a202c;
+  --btn-text: #ffffff;
+  --border-color: #e2e8f0;
+}
+
+/* Dark theme overrides when data-theme="dark" is set on <html> */
+[data-theme="dark"] {
+  --bg-color: #121826;
+  --card-bg: #1e293b;
+  --text-color: #f1f5f9;
+  --muted-text: #94a3b8;
+  --btn-bg: #38bdf8;
+  --btn-text: #0f172a;
+  --border-color: #334155;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.app {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 2rem 2.5rem;
+  max-width: 420px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+p {
+  color: var(--muted-text);
+  margin-bottom: 1.5rem;
+}
+
+#theme-toggle {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+#theme-toggle:hover {
+  opacity: 0.9;
+}
