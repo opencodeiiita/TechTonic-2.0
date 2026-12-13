@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Browser API Task — Copy to Clipboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Browser API Task</h1>
+    <p class="subtitle">Feature: Copy to Clipboard (Clipboard API)</p>
+
+    <textarea
+      id="text-input"
+      rows="4"
+      placeholder="Type or paste something here to copy..."
+    ></textarea>
+
+    <button id="copy-btn" type="button">Copy to Clipboard</button>
+
+    <div id="output" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
