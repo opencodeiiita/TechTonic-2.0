@@ -1,0 +1,6 @@
+total 16
+drwxr-xr-x 2 kiit kiit 4096 Dec 19 06:23 .
+drwxr-x--- 9 kiit kiit 4096 Dec 19 06:23 ..
+-rw-r--r-- 1 kiit kiit   11 Dec 19 06:23 .secret.txt
+-rw-r--r-- 1 kiit kiit    0 Dec 19 06:23 output.txt
+-r--r--r-- 1 kiit kiit   16 Dec 19 06:23 visible.txt
