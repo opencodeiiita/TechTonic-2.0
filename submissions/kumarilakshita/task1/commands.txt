@@ -1,0 +1,8 @@
+# Commands executed in ~/cyber_lab on Ubuntu (WSL2)
+mkdir -p ~/cyber_lab
+cd ~/cyber_lab
+echo "visible content" > visible.txt
+echo "top secret" > .secret.txt
+chmod 444 visible.txt
+ls -la
+ls -la > output.txt
